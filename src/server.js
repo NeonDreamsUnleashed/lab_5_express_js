@@ -1,5 +1,7 @@
-import app from './app.js';
+const app = require('./app');
 
-import { PORT } from './common/config.js';
+const PORT = 4000;
 
-app.listen(PORT, () => console.log(`App is running on http://localhost:${PORT}`));
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
