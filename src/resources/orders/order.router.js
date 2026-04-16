@@ -1,5 +1,7 @@
-const router = require('express').Router();
-const controller = require('./order.controller');
+import { Router } from 'express';
+import * as controller from './order.controller.js';
+
+const router = Router();
 
 router.get('/', controller.getAll);
 router.get('/:id', controller.getById);
@@ -8,4 +10,4 @@ router.post('/', controller.create);
 router.put('/:id', controller.update);
 router.delete('/:id', controller.remove);
 
-module.exports = router;
+export default router;

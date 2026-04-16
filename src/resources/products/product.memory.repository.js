@@ -1,15 +1,16 @@
 const products = [];
 
-const getAll = () => products;
+export const getAll = () => products;
 
-const getById = (id) => products.find(p => p.id === id);
+export const getById = (id) =>
+  products.find(p => p.id === id);
 
-const create = (product) => {
+export const create = (product) => {
   products.push(product);
   return product;
 };
 
-const update = (id, data) => {
+export const update = (id, data) => {
   const index = products.findIndex(p => p.id === id);
   if (index === -1) return null;
 
@@ -17,11 +18,9 @@ const update = (id, data) => {
   return products[index];
 };
 
-const remove = (id) => {
+export const remove = (id) => {
   const index = products.findIndex(p => p.id === id);
   if (index === -1) return null;
 
   return products.splice(index, 1)[0];
 };
-
-module.exports = { getAll, getById, create, update, remove };

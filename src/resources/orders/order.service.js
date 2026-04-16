@@ -1,21 +1,21 @@
-const repo = require('./order.memory.repository');
-const clientRepo = require('../clients/client.memory.repository');
-const productRepo = require('../products/product.memory.repository');
+import * as repo from './order.memory.repository.js';
+import * as clientRepo from '../clients/client.memory.repository.js';
+import * as productRepo from '../products/product.memory.repository.js';
 
-const getAll = () => repo.getAll();
+export const getAll = () => repo.getAll();
 
-const getById = (id) => repo.getById(id);
+export const getById = (id) => repo.getById(id);
 
-const create = (data) => {
+export const create = (data) => {
   const client = clientRepo.getById(data.clientId);
   if (!client) return null;
 
   return repo.create(data);
 };
 
-const update = (id, data) => repo.update(id, data);
+export const update = (id, data) => repo.update(id, data);
 
-const remove = (id) => {
+export const remove = (id) => {
   const order = repo.remove(id);
   if (!order) return null;
 
@@ -24,5 +24,3 @@ const remove = (id) => {
 
   return order;
 };
-
-module.exports = { getAll, getById, create, update, remove };

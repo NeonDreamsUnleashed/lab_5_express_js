@@ -1,15 +1,16 @@
 const clients = [];
 
-const getAll = () => clients;
+export const getAll = () => clients;
 
-const getById = (id) => clients.find(c => c.id === id);
+export const getById = (id) =>
+  clients.find(c => c.id === id);
 
-const create = (client) => {
+export const create = (client) => {
   clients.push(client);
   return client;
 };
 
-const update = (id, data) => {
+export const update = (id, data) => {
   const index = clients.findIndex(c => c.id === id);
   if (index === -1) return null;
 
@@ -17,11 +18,9 @@ const update = (id, data) => {
   return clients[index];
 };
 
-const remove = (id) => {
+export const remove = (id) => {
   const index = clients.findIndex(c => c.id === id);
   if (index === -1) return null;
 
   return clients.splice(index, 1)[0];
 };
-
-module.exports = { getAll, getById, create, update, remove };

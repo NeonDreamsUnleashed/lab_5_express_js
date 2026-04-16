@@ -1,22 +1,19 @@
-const express = require('express');
+import express from 'express';
 
-const clientRouter = require('./resources/clients/client.router');
-const orderRouter = require('./resources/orders/order.router');
-const productRouter = require('./resources/products/product.router');
+import clientRouter from './resources/clients/client.router.js';
+import orderRouter from './resources/orders/order.router.js';
+import productRouter from './resources/products/product.router.js';
 
 const app = express();
 
-// парсинг JSON
 app.use(express.json());
 
-// роуты
 app.use('/client', clientRouter);
 app.use('/order', orderRouter);
 app.use('/products', productRouter);
 
-// обработка несуществующих маршрутов
 app.use((req, res) => {
   res.status(404).json({ message: 'Not found' });
 });
 
-module.exports = app;
+export default app;
