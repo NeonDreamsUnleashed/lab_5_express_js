@@ -22,8 +22,8 @@ export const productsRepository = {
   update(id: string, data: Partial<ProductCreateDto>): IProduct | null {
     const index = products.findIndex((p) => p.id === id);
     if (index === -1) return null;
-    products[index] = { ...products[index] as IProduct, ...data };
-    return products[index] as IProduct;
+    products[index] = { ...products[index], ...data };
+    return products[index];
   },
 
   delete(id: string): boolean {

@@ -22,8 +22,8 @@ export const orderRepository = {
   update(id: string, data: Partial<OrderCreateDto>): IOrder | null {
     const index = orders.findIndex((o) => o.id === id);
     if (index === -1) return null;
-    orders[index] = { ...orders[index] as IOrder, ...data };
-    return orders[index] as IOrder;
+    orders[index] = { ...orders[index], ...data };
+    return orders[index];
   },
 
   delete(id: string): boolean {

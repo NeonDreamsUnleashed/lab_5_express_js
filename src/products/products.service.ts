@@ -1,17 +1,25 @@
-import { productsRepository } from './products.memory.repository.js';
-import { ProductCreateDto, IProduct } from './products.model.js';
+import { Product } from './products.model.js';
 
-export const productsService = {
-  getAll(): IProduct[] { return productsRepository.findAll(); },
-  getById(id: string): IProduct | null { return productsRepository.findById(id); },
+let products: Product[] = [];
 
-  create(data: ProductCreateDto): IProduct {
-    return productsRepository.create({ ...data, orderId: data.orderId ?? null });
-  },
+export const getAll = (): Product[] => products;
 
-  update(id: string, data: Partial<ProductCreateDto>): IProduct | null {
-    return productsRepository.update(id, data);
-  },
+export const getById = (id: string): Product | undefined =>
+  products.find(p => p.id === id);
 
-  delete(id: string): boolean { return productsRepository.delete(id); },
+export const create = (product: Product): Product => {
+  products.push(product);
+  return product;
+};
+
+export const update = (id: string, product: Product): Product | null => {
+  const index = products.findIndex(p => p.id === id);
+  if (index === -1) return null;
+
+  products[index] = product;
+  return product;
+};
+
+export const remove = (id: string): void => {
+  products = products.filter(p => p.id !== id);
 };

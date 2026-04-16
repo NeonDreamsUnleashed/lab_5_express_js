@@ -1,34 +1,33 @@
-import { Client, ClientCreateDto, IClient } from './client.model.js';
+import { Client } from './client.model.js';
 
-// Хранилище клиентов в памяти
-const clients: IClient[] = [];
+const clients: Client[] = [];
 
-export const clientRepository = {
-  findAll(): IClient[] {
-    return clients;
-  },
+const getAll = (): Client[] => clients;
 
-  findById(id: string): IClient | null {
-    return clients.find((c) => c.id === id) ?? null;
-  },
+const getById = (id: string): Client | undefined =>
+  clients.find((c) => c.id === id);
 
-  create(data: ClientCreateDto): IClient {
-    const client = new Client(data);
-    clients.push(client);
-    return client;
-  },
-
-  update(id: string, data: Partial<ClientCreateDto>): IClient | null {
-    const index = clients.findIndex((c) => c.id === id);
-    if (index === -1) return null;
-    clients[index] = { ...clients[index] as IClient, ...data };
-    return clients[index] as IClient;
-  },
-
-  delete(id: string): boolean {
-    const index = clients.findIndex((c) => c.id === id);
-    if (index === -1) return false;
-    clients.splice(index, 1);
-    return true;
-  },
+const create = (client: Client): Client => {
+  clients.push(client);
+  return client;
 };
+
+const update = (id: string, data: Client): Client | undefined => {
+  const index = clients.findIndex((c) => c.id === id);
+
+  if (index === -1) return undefined;
+
+  clients[index] = { ...clients[index], ...data };
+  return clients[index];
+};
+
+const remove = (id: string): boolean => {
+  const index = clients.findIndex((c) => c.id === id);
+
+  if (index === -1) return false;
+
+  clients.splice(index, 1);
+  return true;
+};
+
+export { getAll, getById, create, update, remove };

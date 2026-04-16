@@ -1,33 +1,25 @@
-import { clientRepository } from './client.memory.repository.js';
-import { orderRepository } from '../order/order.memory.repository.js';
-import { ClientCreateDto, IClient } from './client.model.js';
-import { IOrder } from '../order/order.model.js';
+import { Client } from './client.model.js';
 
-export const clientService = {
-  getAll(): IClient[] {
-    return clientRepository.findAll();
-  },
+let clients: Client[] = [];
 
-  getById(id: string): IClient | null {
-    return clientRepository.findById(id);
-  },
+export const getAll = (): Client[] => clients;
 
-  getOrders(clientId: string): IOrder[] {
-    return orderRepository.findByClientId(clientId);
-  },
+export const getById = (id: string): Client | undefined =>
+  clients.find(c => c.id === id);
 
-  create(data: ClientCreateDto): IClient {
-    return clientRepository.create(data);
-  },
+export const create = (client: Client): Client => {
+  clients.push(client);
+  return client;
+};
 
-  update(id: string, data: Partial<ClientCreateDto>): IClient | null {
-    return clientRepository.update(id, data);
-  },
+export const update = (id: string, client: Client): Client | null => {
+  const index = clients.findIndex(c => c.id === id);
+  if (index === -1) return null;
 
-  // При удалении клиента удаляем все его заказы
-  delete(id: string): boolean {
-    const orders = orderRepository.findByClientId(id);
-    orders.forEach((order) => orderRepository.delete(order.id));
-    return clientRepository.delete(id);
-  },
+  clients[index] = client;
+  return client;
+};
+
+export const remove = (id: string): void => {
+  clients = clients.filter(c => c.id !== id);
 };

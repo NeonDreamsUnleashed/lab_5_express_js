@@ -1,33 +1,38 @@
 import { Request, Response } from 'express';
-import { productsService } from './products.service.js';
-import { ProductCreateDto } from './products.model.js';
+import { Product } from './products.model.js';
+import * as service from './products.service.js';
 
-export const productsController = {
-  getAll(_req: Request, res: Response): void {
-    res.status(200).json(productsService.getAll());
-  },
+export const getAll = (_req: Request, res: Response): void => {
+  res.json(service.getAll());
+};
 
-  getById(req: Request, res: Response): void {
-    const product = productsService.getById(req.params['productsId'] as string);
-    if (!product) { res.status(404).json({ message: 'Product not found' }); return; }
-    res.status(200).json(product);
-  },
+export const getById = (
+  req: Request<{ productsId: string }>,
+  res: Response
+): void => {
+  res.json(service.getById(req.params.productsId));
+};
 
-  create(req: Request, res: Response): void {
-    const body = req.body as ProductCreateDto;
-    const orderId = (body.orderId ?? req.query['orderId'] ?? null) as string | null;
-    res.status(201).json(productsService.create({ ...body, orderId }));
-  },
+export const create = (
+  req: Request<Record<string, never>, Record<string, never>, Product>,
+  res: Response
+): void => {
+  const product: Product = req.body;
+  res.status(201).json(service.create(product));
+};
 
-  update(req: Request, res: Response): void {
-    const product = productsService.update(req.params['productsId'] as string, req.body as Partial<ProductCreateDto>);
-    if (!product) { res.status(404).json({ message: 'Product not found' }); return; }
-    res.status(200).json(product);
-  },
+export const update = (
+  req: Request<{ productsId: string }, Record<string, never>, Product>,
+  res: Response
+): void => {
+  const product: Product = req.body;
+  res.json(service.update(req.params.productsId, product));
+};
 
-  delete(req: Request, res: Response): void {
-    const deleted = productsService.delete(req.params['productsId'] as string);
-    if (!deleted) { res.status(404).json({ message: 'Product not found' }); return; }
-    res.status(204).send();
-  },
+export const remove = (
+  req: Request<{ productsId: string }>,
+  res: Response
+): void => {
+  service.remove(req.params.productsId);
+  res.status(204).send();
 };

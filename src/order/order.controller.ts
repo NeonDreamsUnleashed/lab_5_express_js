@@ -1,39 +1,45 @@
 import { Request, Response } from 'express';
-import { orderService } from './order.service.js';
-import { OrderCreateDto } from './order.model.js';
+import { Order } from './order.model.js';
+import * as service from './order.service.js';
 
-export const orderController = {
-  getAll(_req: Request, res: Response): void {
-    res.status(200).json(orderService.getAll());
-  },
+export const getAll = (_req: Request, res: Response): void => {
+  res.json(service.getAll());
+};
 
-  getById(req: Request, res: Response): void {
-    const order = orderService.getById(req.params['orderId'] as string);
-    if (!order) { res.status(404).json({ message: 'Order not found' }); return; }
-    res.status(200).json(order);
-  },
+export const getById = (
+  req: Request<{ orderId: string }>,
+  res: Response
+): void => {
+  res.json(service.getById(req.params.orderId));
+};
 
-  getProducts(req: Request, res: Response): void {
-    const products = orderService.getProducts(req.params['orderId'] as string);
-    if (!products) { res.status(404).json({ message: 'Order not found' }); return; }
-    res.status(200).json(products);
-  },
+export const getProducts = (
+  req: Request<{ orderId: string }>,
+  res: Response
+): void => {
+  res.json(service.getProducts(req.params.orderId));
+};
 
-  create(req: Request, res: Response): void {
-    const body = req.body as OrderCreateDto;
-    const clientId = (body.clientId ?? req.query['clientId']) as string;
-    res.status(201).json(orderService.create({ ...body, clientId }));
-  },
+export const create = (
+  req: Request<Record<string, never>, Record<string, never>, Order>,
+  res: Response
+): void => {
+  const order: Order = req.body;
+  res.status(201).json(service.create(order));
+};
 
-  update(req: Request, res: Response): void {
-    const order = orderService.update(req.params['orderId'] as string, req.body as Partial<OrderCreateDto>);
-    if (!order) { res.status(404).json({ message: 'Order not found' }); return; }
-    res.status(200).json(order);
-  },
+export const update = (
+  req: Request<{ orderId: string }, Record<string, never>, Order>,
+  res: Response
+): void => {
+  const order: Order = req.body;
+  res.json(service.update(req.params.orderId, order));
+};
 
-  delete(req: Request, res: Response): void {
-    const deleted = orderService.delete(req.params['orderId'] as string);
-    if (!deleted) { res.status(404).json({ message: 'Order not found' }); return; }
-    res.status(204).send();
-  },
+export const remove = (
+  req: Request<{ orderId: string }>,
+  res: Response
+): void => {
+  service.remove(req.params.orderId);
+  res.status(204).send();
 };
