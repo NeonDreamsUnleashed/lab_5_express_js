@@ -320,3 +320,13 @@
     at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
 2026-04-27T20:21:40.695Z [INFO]: GET /error status=500 query={} body={}
 2026-04-27T20:21:40.728Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:40:04.689Z [INFO]: Server started on http://localhost:4000
+2026-04-27T20:48:46.422Z [INFO]: Server started on http://localhost:4000
+2026-04-27T20:54:57.640Z [INFO]: Server started on http://localhost:4000
+2026-04-27T20:55:23.636Z [INFO]: GET / status=304 query={} body={}
+2026-04-27T20:55:23.716Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:56:06.870Z [INFO]: GET / status=304 query={} body={}
+2026-04-27T20:56:06.932Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:57:22.546Z [INFO]: Server started on http://localhost:4000
+2026-04-27T20:57:25.479Z [INFO]: GET / status=304 query={} body={}
+2026-04-27T20:57:25.522Z [INFO]: GET /favicon.ico status=404 query={} body={}
