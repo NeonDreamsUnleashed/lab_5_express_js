@@ -1,15 +1,25 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.productsService = void 0;
-const products_memory_repository_js_1 = require("./products.memory.repository.js");
-exports.productsService = {
-    getAll() { return products_memory_repository_js_1.productsRepository.findAll(); },
-    getById(id) { return products_memory_repository_js_1.productsRepository.findById(id); },
-    create(data) {
-        return products_memory_repository_js_1.productsRepository.create({ ...data, orderId: data.orderId ?? null });
-    },
-    update(id, data) {
-        return products_memory_repository_js_1.productsRepository.update(id, data);
-    },
-    delete(id) { return products_memory_repository_js_1.productsRepository.delete(id); },
+exports.remove = exports.update = exports.create = exports.getById = exports.getAll = void 0;
+let products = [];
+const getAll = () => products;
+exports.getAll = getAll;
+const getById = (id) => products.find(p => p.id === id);
+exports.getById = getById;
+const create = (product) => {
+    products.push(product);
+    return product;
 };
+exports.create = create;
+const update = (id, product) => {
+    const index = products.findIndex(p => p.id === id);
+    if (index === -1)
+        return null;
+    products[index] = product;
+    return product;
+};
+exports.update = update;
+const remove = (id) => {
+    products = products.filter(p => p.id !== id);
+};
+exports.remove = remove;

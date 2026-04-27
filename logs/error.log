@@ -1,0 +1,60 @@
+2026-04-27T20:03:07.352Z [ERROR]: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+2026-04-27T20:03:07.353Z [ERROR]: SyntaxError: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:169:10)
+    at parse (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:86:15)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2026-04-27T20:09:19.642Z [ERROR]: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+2026-04-27T20:09:19.642Z [ERROR]: SyntaxError: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:169:10)
+    at parse (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:86:15)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2026-04-27T20:09:31.864Z [ERROR]: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+2026-04-27T20:09:31.864Z [ERROR]: SyntaxError: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:169:10)
+    at parse (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:86:15)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2026-04-27T20:19:36.740Z [ERROR]: Oops!
+2026-04-27T20:19:36.740Z [ERROR]: Error: Oops!
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\build\app.js:29:11
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:280:10)
+    at logger (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\morgan\index.js:144:5)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+2026-04-27T20:21:40.694Z [ERROR]: Oops!
+2026-04-27T20:21:40.694Z [ERROR]: Error: Oops!
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\build\app.js:29:11
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:280:10)
+    at logger (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\morgan\index.js:144:5)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)

@@ -1,44 +1,60 @@
 "use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.clientController = void 0;
-const client_service_js_1 = require("./client.service.js");
-exports.clientController = {
-    getAll(_req, res) {
-        res.status(200).json(client_service_js_1.clientService.getAll());
-    },
-    getById(req, res) {
-        const client = client_service_js_1.clientService.getById(req.params['clientId']);
-        if (!client) {
-            res.status(404).json({ message: 'Client not found' });
-            return;
-        }
-        res.status(200).json(client);
-    },
-    getOrders(req, res) {
-        const client = client_service_js_1.clientService.getById(req.params['clientId']);
-        if (!client) {
-            res.status(404).json({ message: 'Client not found' });
-            return;
-        }
-        res.status(200).json(client_service_js_1.clientService.getOrders(req.params['clientId']));
-    },
-    create(req, res) {
-        res.status(201).json(client_service_js_1.clientService.create(req.body));
-    },
-    update(req, res) {
-        const client = client_service_js_1.clientService.update(req.params['clientId'], req.body);
-        if (!client) {
-            res.status(404).json({ message: 'Client not found' });
-            return;
-        }
-        res.status(200).json(client);
-    },
-    delete(req, res) {
-        const deleted = client_service_js_1.clientService.delete(req.params['clientId']);
-        if (!deleted) {
-            res.status(404).json({ message: 'Client not found' });
-            return;
-        }
-        res.status(204).send();
-    },
+exports.remove = exports.update = exports.create = exports.getById = exports.getAll = void 0;
+const service = __importStar(require("./client.service.js"));
+const getAll = (_req, res) => {
+    res.json(service.getAll());
 };
+exports.getAll = getAll;
+const getById = (req, res) => {
+    res.json(service.getById(req.params.id));
+};
+exports.getById = getById;
+const create = (req, res) => {
+    const client = req.body;
+    res.status(201).json(service.create(client));
+};
+exports.create = create;
+const update = (req, res) => {
+    const client = req.body;
+    res.json(service.update(req.params.id, client));
+};
+exports.update = update;
+const remove = (req, res) => {
+    service.remove(req.params.id);
+    res.status(204).send();
+};
+exports.remove = remove;

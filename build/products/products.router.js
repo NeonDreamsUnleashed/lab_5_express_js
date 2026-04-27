@@ -1,11 +1,11 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.productsRouter = void 0;
 const express_1 = require("express");
 const products_controller_js_1 = require("./products.controller.js");
-exports.productsRouter = (0, express_1.Router)();
-exports.productsRouter.get('/', products_controller_js_1.productsController.getAll);
-exports.productsRouter.get('/:productsId', products_controller_js_1.productsController.getById);
-exports.productsRouter.post('/', products_controller_js_1.productsController.create);
-exports.productsRouter.put('/:productsId', products_controller_js_1.productsController.update);
-exports.productsRouter.delete('/:productsId', products_controller_js_1.productsController.delete);
+const router = (0, express_1.Router)();
+router.get('/', products_controller_js_1.getAll);
+router.get('/:productsId', products_controller_js_1.getById);
+router.post('/', products_controller_js_1.create);
+router.put('/:productsId', products_controller_js_1.update);
+router.delete('/:productsId', products_controller_js_1.remove);
+exports.default = router;

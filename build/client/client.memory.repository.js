@@ -1,33 +1,29 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.clientRepository = void 0;
-const client_model_js_1 = require("./client.model.js");
-// Хранилище клиентов в памяти
+exports.remove = exports.update = exports.create = exports.getById = exports.getAll = void 0;
 const clients = [];
-exports.clientRepository = {
-    findAll() {
-        return clients;
-    },
-    findById(id) {
-        return clients.find((c) => c.id === id) ?? null;
-    },
-    create(data) {
-        const client = new client_model_js_1.Client(data);
-        clients.push(client);
-        return client;
-    },
-    update(id, data) {
-        const index = clients.findIndex((c) => c.id === id);
-        if (index === -1)
-            return null;
-        clients[index] = { ...clients[index], ...data };
-        return clients[index];
-    },
-    delete(id) {
-        const index = clients.findIndex((c) => c.id === id);
-        if (index === -1)
-            return false;
-        clients.splice(index, 1);
-        return true;
-    },
+const getAll = () => clients;
+exports.getAll = getAll;
+const getById = (id) => clients.find((c) => c.id === id);
+exports.getById = getById;
+const create = (client) => {
+    clients.push(client);
+    return client;
 };
+exports.create = create;
+const update = (id, data) => {
+    const index = clients.findIndex((c) => c.id === id);
+    if (index === -1)
+        return undefined;
+    clients[index] = { ...clients[index], ...data };
+    return clients[index];
+};
+exports.update = update;
+const remove = (id) => {
+    const index = clients.findIndex((c) => c.id === id);
+    if (index === -1)
+        return false;
+    clients.splice(index, 1);
+    return true;
+};
+exports.remove = remove;

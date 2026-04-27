@@ -1,0 +1,322 @@
+2026-04-27T19:49:14.888Z [INFO]: Server started on http://localhost:4000
+2026-04-27T19:49:18.932Z [INFO]: GET / status=304 query={} body={}
+2026-04-27T19:49:18.986Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:49:41.112Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T19:49:41.140Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:49:44.667Z [INFO]: GET /clients status=404 query={} body={}
+2026-04-27T19:49:44.692Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:49:51.972Z [INFO]: GET /products status=200 query={} body={}
+2026-04-27T19:49:51.995Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:52:43.702Z [INFO]: GET /client status=200 query={} body={"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T19:52:49.263Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:52:49.293Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:52:50.199Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:52:50.226Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:52:58.237Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:52:58.264Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:55:08.893Z [INFO]: POST /client status=201 query={} body={"id":"1","name":"????","email":"ivan@mail.com","phone":"79999999999"}
+2026-04-27T19:55:22.219Z [INFO]: POST /order status=201 query={} body={"id":"10","clientId":"1","productsId":["100"]}
+2026-04-27T19:55:47.276Z [INFO]: GET / status=304 query={} body={}
+2026-04-27T19:55:47.359Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:55:54.408Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T19:55:54.438Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:04.966Z [INFO]: GET /client status=200 query={} body={"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T19:56:09.536Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:09.567Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:33.413Z [INFO]: GET /client status=200 query={} body={"name":"Иван2","email":"ivan2@mail.com","phone":"+7999900000"}
+2026-04-27T19:56:35.044Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:35.068Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:36.006Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:36.029Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:36.660Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:36.683Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:36.850Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:36.873Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:37.034Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:37.060Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:37.218Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:37.239Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:37.409Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T19:56:37.435Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:47.211Z [INFO]: POST /client status=201 query={} body={"name":"Иван2","email":"ivan2@mail.com","phone":"+7999900000"}
+2026-04-27T19:56:49.140Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T19:56:49.162Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:58.097Z [INFO]: GET /products status=304 query={} body={}
+2026-04-27T19:56:58.122Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:56:59.673Z [INFO]: GET /products status=304 query={} body={}
+2026-04-27T19:56:59.697Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:57:44.881Z [INFO]: POST /products status=201 query={} body={"name":"Ноутбук","price":50000}
+2026-04-27T19:57:49.083Z [INFO]: POST /products status=201 query={} body={"name":"Ноутбук1","price":150000}
+2026-04-27T19:57:52.707Z [INFO]: GET /products status=200 query={} body={}
+2026-04-27T19:57:52.741Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:58:46.239Z [INFO]: POST /order status=201 query={} body={"clientId":1,"productsId":[1,2]}
+2026-04-27T19:58:55.530Z [INFO]: GET /orders status=404 query={} body={}
+2026-04-27T19:58:55.554Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:58:57.482Z [INFO]: GET /orders status=404 query={} body={}
+2026-04-27T19:58:57.504Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:58:58.634Z [INFO]: GET /orders status=404 query={} body={}
+2026-04-27T19:58:58.660Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T19:59:03.337Z [INFO]: GET /order status=200 query={} body={}
+2026-04-27T19:59:03.363Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:00:03.099Z [INFO]: POST /client status=201 query={} body={"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:00:17.092Z [INFO]: GET /clients status=404 query={} body={}
+2026-04-27T20:00:17.129Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:00:20.924Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:00:20.950Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:02:00.362Z [INFO]: GET /client/1 status=200 query={} body={}
+2026-04-27T20:02:00.392Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:02:04.695Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:02:04.720Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:02:25.508Z [INFO]: GET /client/2 status=200 query={} body={}
+2026-04-27T20:02:25.544Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:02:31.801Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:02:31.841Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:03:07.352Z [ERROR]: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+2026-04-27T20:03:07.353Z [ERROR]: SyntaxError: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:169:10)
+    at parse (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:86:15)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2026-04-27T20:03:22.743Z [INFO]: Server started on http://localhost:4000
+2026-04-27T20:03:31.521Z [INFO]: POST /client status=201 query={} body={"id":2,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:03:39.698Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:03:39.739Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:03:42.405Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:03:42.432Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:03:44.436Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:03:45.233Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:03:45.256Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:03:46.100Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:03:46.120Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:03:51.773Z [INFO]: POST /client status=201 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:03:53.437Z [INFO]: POST /client status=201 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:03:55.230Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:03:55.251Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:04:19.209Z [INFO]: DELETE /client/1 status=204 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:04:23.650Z [INFO]: DELETE /client/1 status=204 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:04:29.791Z [INFO]: DELETE /client/1 status=204 query={} body={}
+2026-04-27T20:04:37.447Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:04:37.471Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:04:38.143Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:04:38.170Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:04:52.678Z [INFO]: DELETE /client/1 status=204 query={} body={}
+2026-04-27T20:04:59.725Z [INFO]: POST /client/1 status=404 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:05:03.810Z [INFO]: POST /client/1 status=404 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:05:19.642Z [INFO]: Server started on http://localhost:4000
+2026-04-27T20:05:22.283Z [INFO]: POST /client status=201 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:05:30.650Z [INFO]: DELETE /client/1 status=204 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:05:33.631Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:05:33.656Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:34.278Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:34.303Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:38.866Z [INFO]: GET /client/1 status=200 query={} body={}
+2026-04-27T20:05:42.810Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:43.721Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:43.751Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:45.605Z [INFO]: DELETE /client/1 status=204 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:05:46.070Z [INFO]: DELETE /client/1 status=204 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:05:47.534Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:47.557Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:48.064Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:48.086Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:48.274Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:48.296Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:48.455Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:48.479Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:48.650Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:48.673Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:55.602Z [INFO]: DELETE /client/0 status=204 query={} body={"id":1,"name":"Dan","email":"Dan@mail.com","phone":"+123129999999999"}
+2026-04-27T20:05:57.086Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:57.106Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:57.653Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:57.674Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:57.843Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:57.862Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:58.012Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:58.033Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:58.187Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:58.209Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:58.364Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:58.385Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:58.527Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:58.547Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:58.703Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:58.726Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:05:58.885Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:05:58.908Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:06:35.538Z [INFO]: POST /client status=201 query={} body={"id":10,"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T20:06:40.036Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:06:40.070Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:06:54.178Z [INFO]: GET /client/10 status=200 query={} body={}
+2026-04-27T20:06:58.719Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:02.264Z [INFO]: GET /client/1 status=200 query={} body={}
+2026-04-27T20:07:14.071Z [INFO]: GET /clients/1 status=404 query={} body={}
+2026-04-27T20:07:14.095Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:19.646Z [INFO]: GET /clients/0 status=404 query={} body={}
+2026-04-27T20:07:19.668Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:23.422Z [INFO]: GET /clients/1 status=404 query={} body={}
+2026-04-27T20:07:23.448Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:34.070Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:34.506Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:35.518Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:36.973Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:36.994Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:39.644Z [INFO]: DELETE /client/10 status=204 query={} body={}
+2026-04-27T20:07:41.367Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:41.390Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:42.009Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:42.028Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:42.223Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:42.269Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:42.423Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:42.445Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:42.695Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:42.718Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:42.950Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:42.971Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:43.301Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:07:43.321Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:07:57.246Z [INFO]: GET /client/1 status=200 query={} body={}
+2026-04-27T20:08:15.176Z [INFO]: Server started on http://localhost:4000
+2026-04-27T20:08:17.806Z [INFO]: GET / status=304 query={} body={}
+2026-04-27T20:08:17.863Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:08:31.186Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:08:31.210Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:08:36.237Z [INFO]: GET /clients status=404 query={} body={}
+2026-04-27T20:08:36.261Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:09:19.642Z [ERROR]: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+2026-04-27T20:09:19.642Z [ERROR]: SyntaxError: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:169:10)
+    at parse (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:86:15)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2026-04-27T20:09:31.864Z [ERROR]: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+2026-04-27T20:09:31.864Z [ERROR]: SyntaxError: Unexpected token '"', ""{\r\n  \""... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:169:10)
+    at parse (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\types\json.js:86:15)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\body-parser\lib\read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2026-04-27T20:09:38.196Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:09:38.246Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:10:03.569Z [INFO]: GET / status=304 query={} body={}
+2026-04-27T20:10:03.627Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:10:12.926Z [INFO]: POST /client status=201 query={} body={"id":1,"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T20:10:18.304Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:10:18.335Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:10:19.923Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:10:19.951Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:10:24.063Z [INFO]: GET /client/1 status=200 query={} body={}
+2026-04-27T20:10:29.281Z [INFO]: GET /clients/1 status=404 query={} body={}
+2026-04-27T20:10:29.308Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:10:39.978Z [INFO]: GET /clients/1 status=404 query={} body={}
+2026-04-27T20:10:40.001Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:10:47.575Z [INFO]: POST /client status=201 query={} body={"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T20:10:48.506Z [INFO]: POST /client status=201 query={} body={"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T20:10:51.127Z [INFO]: GET /client/1 status=200 query={} body={}
+2026-04-27T20:10:54.799Z [INFO]: GET /client status=200 query={} body={}
+2026-04-27T20:10:54.828Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:10:56.777Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:10:56.810Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:11:16.371Z [INFO]: GET /client/1 status=200 query={} body={}
+2026-04-27T20:11:20.815Z [INFO]: DELETE /client status=404 query={} body={"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T20:11:22.423Z [INFO]: DELETE /client status=404 query={} body={"name":"Иван","email":"ivan@mail.com","phone":"+79999999999"}
+2026-04-27T20:11:32.464Z [INFO]: DELETE /client status=404 query={} body={}
+2026-04-27T20:11:33.201Z [INFO]: DELETE /client status=404 query={} body={}
+2026-04-27T20:11:54.595Z [INFO]: DELETE /client/1 status=204 query={} body={}
+2026-04-27T20:12:03.648Z [INFO]: GET /clients status=404 query={} body={}
+2026-04-27T20:12:03.692Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:05.885Z [INFO]: GET /clients status=404 query={} body={}
+2026-04-27T20:12:05.906Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:08.158Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:08.189Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:09.916Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:09.942Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:10.388Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:10.407Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:10.596Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:10.619Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:10.820Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:10.843Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:11.412Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:11.433Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:12.153Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:12.175Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:12:12.395Z [INFO]: GET /client status=304 query={} body={}
+2026-04-27T20:12:12.419Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:13:11.915Z [INFO]: GET /products status=200 query={} body={}
+2026-04-27T20:13:11.958Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:13:45.577Z [INFO]: POST /products status=201 query={} body={"id":"100","name":"Phone","price":500,"ageOfIssue":2023,"lifeTime":5,"orderId":"10"}
+2026-04-27T20:13:46.458Z [INFO]: POST /products status=201 query={} body={"id":"100","name":"Phone","price":500,"ageOfIssue":2023,"lifeTime":5,"orderId":"10"}
+2026-04-27T20:13:48.932Z [INFO]: POST /products status=201 query={} body={"id":"1001","name":"Phone","price":500,"ageOfIssue":2023,"lifeTime":5,"orderId":"10"}
+2026-04-27T20:13:50.791Z [INFO]: POST /products status=201 query={} body={"id":"10012","name":"Phone","price":500,"ageOfIssue":2023,"lifeTime":5,"orderId":"10"}
+2026-04-27T20:14:03.417Z [INFO]: GET /products status=200 query={} body={}
+2026-04-27T20:14:03.520Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:16:28.791Z [INFO]: GET /products/100 status=200 query={} body={}
+2026-04-27T20:16:28.835Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:16:50.634Z [INFO]: POST /products/100 status=404 query={} body={"name":"iPhone","price":900}
+2026-04-27T20:16:53.864Z [INFO]: POST /products/100 status=404 query={} body={"name":"iPhone","price":900}
+2026-04-27T20:17:07.648Z [INFO]: PUT /products/100 status=200 query={} body={"name":"iPhone","price":900}
+2026-04-27T20:17:11.578Z [INFO]: GET /products/100 status=304 query={} body={}
+2026-04-27T20:17:11.616Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:17:12.347Z [INFO]: GET /products/100 status=304 query={} body={}
+2026-04-27T20:17:12.373Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:17:12.892Z [INFO]: GET /products/100 status=304 query={} body={}
+2026-04-27T20:17:12.914Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:17:13.843Z [INFO]: GET /products/100 status=304 query={} body={}
+2026-04-27T20:17:13.865Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:17:39.044Z [INFO]: GET /products status=200 query={} body={}
+2026-04-27T20:17:39.070Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:17:44.896Z [INFO]: DELETE /products/100 status=204 query={} body={}
+2026-04-27T20:17:50.579Z [INFO]: GET /products status=200 query={} body={}
+2026-04-27T20:17:50.602Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:17:51.981Z [INFO]: GET /products status=304 query={} body={}
+2026-04-27T20:17:52.003Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:18:00.745Z [INFO]: DELETE /products/10012 status=204 query={} body={}
+2026-04-27T20:18:02.416Z [INFO]: GET /products status=200 query={} body={}
+2026-04-27T20:18:02.436Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:19:36.740Z [ERROR]: Oops!
+2026-04-27T20:19:36.740Z [ERROR]: Error: Oops!
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\build\app.js:29:11
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:280:10)
+    at logger (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\morgan\index.js:144:5)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+2026-04-27T20:19:36.741Z [INFO]: GET /error status=500 query={} body={}
+2026-04-27T20:19:36.847Z [INFO]: GET /favicon.ico status=404 query={} body={}
+2026-04-27T20:21:40.694Z [ERROR]: Oops!
+2026-04-27T20:21:40.694Z [ERROR]: Error: Oops!
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\build\app.js:29:11
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\index.js:280:10)
+    at logger (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\morgan\index.js:144:5)
+    at Layer.handle [as handle_request] (C:\Users\makam\OneDrive\Desktop\Лабораторные работы\3 курс\2 семестр\РИС\lab7\node_modules\express\lib\router\layer.js:95:5)
+2026-04-27T20:21:40.695Z [INFO]: GET /error status=500 query={} body={}
+2026-04-27T20:21:40.728Z [INFO]: GET /favicon.ico status=404 query={} body={}

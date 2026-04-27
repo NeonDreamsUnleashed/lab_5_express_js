@@ -1,28 +1,25 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.clientService = void 0;
-const client_memory_repository_js_1 = require("./client.memory.repository.js");
-const order_memory_repository_js_1 = require("../order/order.memory.repository.js");
-exports.clientService = {
-    getAll() {
-        return client_memory_repository_js_1.clientRepository.findAll();
-    },
-    getById(id) {
-        return client_memory_repository_js_1.clientRepository.findById(id);
-    },
-    getOrders(clientId) {
-        return order_memory_repository_js_1.orderRepository.findByClientId(clientId);
-    },
-    create(data) {
-        return client_memory_repository_js_1.clientRepository.create(data);
-    },
-    update(id, data) {
-        return client_memory_repository_js_1.clientRepository.update(id, data);
-    },
-    // При удалении клиента удаляем все его заказы
-    delete(id) {
-        const orders = order_memory_repository_js_1.orderRepository.findByClientId(id);
-        orders.forEach((order) => order_memory_repository_js_1.orderRepository.delete(order.id));
-        return client_memory_repository_js_1.clientRepository.delete(id);
-    },
+exports.remove = exports.update = exports.create = exports.getById = exports.getAll = void 0;
+let clients = [];
+const getAll = () => clients;
+exports.getAll = getAll;
+const getById = (id) => clients.find(c => c.id === id);
+exports.getById = getById;
+const create = (client) => {
+    clients.push(client);
+    return client;
 };
+exports.create = create;
+const update = (id, client) => {
+    const index = clients.findIndex(c => c.id === id);
+    if (index === -1)
+        return null;
+    clients[index] = client;
+    return client;
+};
+exports.update = update;
+const remove = (id) => {
+    clients = clients.filter(c => c.id !== id);
+};
+exports.remove = remove;

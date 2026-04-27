@@ -1,24 +1,41 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.orderService = void 0;
-const order_memory_repository_js_1 = require("./order.memory.repository.js");
-const products_memory_repository_js_1 = require("../products/products.memory.repository.js");
-exports.orderService = {
-    getAll() { return order_memory_repository_js_1.orderRepository.findAll(); },
-    getById(id) { return order_memory_repository_js_1.orderRepository.findById(id); },
-    getProducts(orderId) {
-        const order = order_memory_repository_js_1.orderRepository.findById(orderId);
-        if (!order)
-            return null;
-        return products_memory_repository_js_1.productsRepository.findByOrderId(orderId);
-    },
-    create(data) { return order_memory_repository_js_1.orderRepository.create(data); },
-    update(id, data) {
-        return order_memory_repository_js_1.orderRepository.update(id, data);
-    },
-    delete(id) {
-        const products = products_memory_repository_js_1.productsRepository.findByOrderId(id);
-        products.forEach((p) => products_memory_repository_js_1.productsRepository.delete(p.id));
-        return order_memory_repository_js_1.orderRepository.delete(id);
-    },
+exports.remove = exports.update = exports.create = exports.getProducts = exports.getById = exports.getAll = void 0;
+let orders = [];
+// Получить все заказы
+const getAll = () => {
+    return orders;
 };
+exports.getAll = getAll;
+// Получить заказ по id
+const getById = (id) => {
+    return orders.find(order => order.id === id);
+};
+exports.getById = getById;
+// Получить продукты заказа (по productsId)
+const getProducts = (id) => {
+    const order = orders.find(order => order.id === id);
+    return order?.productsId || [];
+};
+exports.getProducts = getProducts;
+// Создать заказ
+const create = (order) => {
+    orders.push(order);
+    return order;
+};
+exports.create = create;
+// Обновить заказ
+const update = (id, updatedOrder) => {
+    const index = orders.findIndex(order => order.id === id);
+    if (index === -1) {
+        return null;
+    }
+    orders[index] = updatedOrder;
+    return updatedOrder;
+};
+exports.update = update;
+// Удалить заказ
+const remove = (id) => {
+    orders = orders.filter(order => order.id !== id);
+};
+exports.remove = remove;
